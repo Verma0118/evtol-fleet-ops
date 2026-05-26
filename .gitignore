@@ -54,3 +54,7 @@ Untitled *.canvas
 
 # macOS
 .DS_Store
+
+# Large binary files — too big for GitHub (>100MB)
+Product/*.pptx
+Product/~$*
