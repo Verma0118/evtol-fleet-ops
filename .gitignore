@@ -57,4 +57,7 @@ Untitled *.canvas
 
 # Large binary files — too big for GitHub (>100MB)
 Product/*.pptx
-Product/~$*
+
+# Word/Excel lock files (temp files created while doc is open)
+~$*
+**\~$*
