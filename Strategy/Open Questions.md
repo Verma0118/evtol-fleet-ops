@@ -6,8 +6,13 @@ Critical unknowns that shape strategy. Update status as answers come in.
 
 ## Market & Distribution
 
+**Q: Does the ICP (centralized 5+ aircraft, compliance-heavy ops) actually have unsolved pain, or are they all running internal software?**
+Status: `Active — validate against first 3 discovery calls from May 25 outreach batch`
+Why it matters: Path C + Path A beachhead is locked as strategy (May 26, 2026) but has NOT been validated by actual operators yet. If Zipline / DDC / Flytrex all say "we built it internally," the go-to-market breaks.
+How to answer: Discovery calls with Tier 1 targets: Zipline, Drone Delivery Canada, DEXA, Flytrex, Matternet. Ask: "walk me through your ops day — what are you tracking manually?"
+
 **Q: Will eVTOL OEMs like Archer keep their software proprietary or open APIs to third parties?**
-Status: `Unanswered`
+Status: `Lower priority — beachhead is drone delivery first. Revisit when approaching first eVTOL customer.`
 Why it matters: Determines if we build manufacturer-agnostic (harder, more valuable) or OEM-specific (easier, more fragile). If OEMs lock down APIs, we either partner early or get shut out.
 How to answer: Direct conversations with Archer, Joby, Wisk. Look at job postings for "software integrations" or "partner API" roles.
 
